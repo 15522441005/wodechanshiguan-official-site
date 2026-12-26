@@ -1,11 +1,11 @@
 {
   "schema": "mycat.story_web.multiline.v0.1",
   "version": "v0.1",
-  "status": "INTERNAL_REVIEW_SKELETON_NOT_FINAL",
+  "status": "INTERNAL_REVIEW_DRAFT_NOT_FINAL",
   "label": "内部故事试读稿·非定版·非最终游戏·非Unity实机",
   "company": "余音互动（上海）科技有限公司",
   "work_positioning": "余音互动第二款游戏《我的铲屎官》",
-  "disclaimer": "本地内部审阅骨架：仅已接入的有据内容可读；七线完整v0.1未到时只显示待接入，不编gap、不用摘要充正文、不造结局。",
+  "disclaimer": "八线均已接入一版完整主线（D1–D28，共1326段）。本页为内部审阅测试稿：非内容验收、非定稿、非公开发布；专业审读与最终放行未完成。",
   "ui_spec": {
     "theme": "warm_paper",
     "max_width_px": 840,
